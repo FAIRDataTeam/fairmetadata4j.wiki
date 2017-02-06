@@ -1,3 +1,10 @@
 # Welcome to the FairMetadata wiki!
 
-This project is a reference implementation of FAIR metadata library. 
+This project is a reference implementation of FAIR metadata library.
+
+## Deployment machine's requirement 
+* JRE 1.7 or higher
+* Maven 3.3.9 or higher
+
+## Applications using this library 
+* [FAIRDataPoint](https://github.com/DTL-FAIRData/FAIRDataPoint)
