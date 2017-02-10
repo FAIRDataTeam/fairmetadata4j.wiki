@@ -11,10 +11,12 @@ This project is a reference implementation of FAIR metadata library.
 
 #### How to install
 
-`git clone https://github.com/DTL-FAIRData/fairmetadata4j` 
-`cd fairmetadata4j`
-`git checkout 0.1-beta` 
-`mvn install``
+```
+$ git clone https://github.com/DTL-FAIRData/fairmetadata4j
+$ cd fairmetadata4j
+$ git checkout 0.1-beta 
+$ mvn install 
+```
 
 #### Developers
 * Rajaram Kaliyaperumal (rr.kaliyaperumal@gmail.com)
