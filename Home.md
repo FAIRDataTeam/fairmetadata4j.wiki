@@ -8,3 +8,10 @@ This project is a reference implementation of FAIR metadata library.
 
 #### Applications using this library 
 * [FAIRDataPoint](https://github.com/DTL-FAIRData/FAIRDataPoint)
+
+#### Usage
+TODO
+
+#### Developers
+* Rajaram Kaliyaperumal <rr.kaliyaperumal@gmail.com>
+* Kees Burger <kees.burger@dtls.nl> 
