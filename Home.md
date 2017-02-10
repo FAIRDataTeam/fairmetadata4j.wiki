@@ -13,5 +13,5 @@ This project is a reference implementation of FAIR metadata library.
 TODO
 
 #### Developers
-* Rajaram Kaliyaperumal <rr.kaliyaperumal@gmail.com>
-* Kees Burger <kees.burger@dtls.nl> 
+* Rajaram Kaliyaperumal (rr.kaliyaperumal@gmail.com)
+* Kees Burger (kees.burger@dtls.nl) 
