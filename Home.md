@@ -1,4 +1,4 @@
-# Welcome to the FairMetadata wiki!
+# Welcome to the fairmetadata4j wiki!
 
 This project is a reference implementation of FAIR metadata library.
 
